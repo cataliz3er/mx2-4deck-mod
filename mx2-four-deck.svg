@@ -1,0 +1,826 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="2556" viewBox="0 0 840 1278"><title>MX2 / Four-deck quick reference</title>
+<defs>
+<linearGradient id="body" x2="1" y2="1">
+<stop offset="0.0" stop-color="#45474c"/>
+<stop offset="0.5" stop-color="#303237"/>
+<stop offset="1.0" stop-color="#282a2e"/>
+</linearGradient>
+<linearGradient id="edge" x2="0" y2="1">
+<stop offset="0.0" stop-color="#575960"/>
+<stop offset="0.5" stop-color="#16171a"/>
+<stop offset="1.0" stop-color="#35373d"/>
+</linearGradient>
+<linearGradient id="cap" x2="0" y2="1">
+<stop offset="0.0" stop-color="#46484f"/>
+<stop offset="1.0" stop-color="#242529"/>
+</linearGradient>
+<linearGradient id="key" x2="0" y2="1">
+<stop offset="0.0" stop-color="#4d5056"/>
+<stop offset="1.0" stop-color="#303238"/>
+</linearGradient>
+<linearGradient id="platter" x2="1" y2="1">
+<stop offset="0.0" stop-color="#65686c"/>
+<stop offset="0.5" stop-color="#484b50"/>
+<stop offset="1.0" stop-color="#303236"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="840" height="1278" rx="0" fill="#101622" stroke="none" stroke-width="1"/>
+<text x="49" y="34.74" text-anchor="start" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#61bdff">TRAKTOR   /   MX2</text>
+<text x="48" y="73.20" text-anchor="start" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#f3f6fb">Four-deck quick reference</text>
+<text x="790" y="44.08" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#f3f6fb">LEFT     A + C</text>
+<text x="790" y="66.08" text-anchor="end" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#f3f6fb">RIGHT     B + D</text>
+<g id="controller" transform="translate(45 88)">
+<rect x="5" y="6" width="740" height="468" rx="4" fill="url(#body)" stroke="#17181b" stroke-width="1.8"/>
+<g id="left" transform="translate(0 0)">
+<rect x="19" y="12" width="171" height="76" rx="5" fill="#212329" stroke="#494c53" stroke-width="0.65"/>
+<g id="left-fx-knob-1" >
+<circle cx="40" cy="33" r="15" fill="#101115" stroke="none" stroke-width="1"/>
+<circle cx="39" cy="31" r="14" fill="url(#edge)" stroke="#090b0e" stroke-width="1"/>
+<circle cx="39" cy="31" r="10.64" fill="url(#cap)" stroke="#51535a" stroke-width="0.6"/>
+<path d="M39 19 L39 25.68" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<text x="39" y="52.56" text-anchor="middle" font-family="Arial, sans-serif" font-size="4.6" font-weight="600" fill="#f3f6fb">D/W</text>
+<g id="left-fx-button-1" >
+<circle cx="39" cy="70" r="13" fill="url(#key)" stroke="#0c0e11" stroke-width="1"/>
+<circle cx="39" cy="70" r="10.530000000000001" fill="none" stroke="#ffb365" stroke-width="0.7"/>
+<text x="39" y="71.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="700" fill="#ffb365"></text>
+</g>
+<g id="left-fx-knob-2" >
+<circle cx="84" cy="33" r="15" fill="#101115" stroke="none" stroke-width="1"/>
+<circle cx="83" cy="31" r="14" fill="url(#edge)" stroke="#090b0e" stroke-width="1"/>
+<circle cx="83" cy="31" r="10.64" fill="url(#cap)" stroke="#51535a" stroke-width="0.6"/>
+<path d="M83 19 L83 25.68" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<text x="83" y="52.56" text-anchor="middle" font-family="Arial, sans-serif" font-size="4.6" font-weight="600" fill="#f3f6fb">1</text>
+<g id="left-fx-button-2" >
+<circle cx="83" cy="70" r="13" fill="url(#key)" stroke="#0c0e11" stroke-width="1"/>
+<circle cx="83" cy="70" r="10.530000000000001" fill="none" stroke="#9ba4b1" stroke-width="1.8"/>
+<text x="83" y="71.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="700" fill="#9ba4b1"></text>
+</g>
+<g id="left-fx-knob-3" >
+<circle cx="128" cy="33" r="15" fill="#101115" stroke="none" stroke-width="1"/>
+<circle cx="127" cy="31" r="14" fill="url(#edge)" stroke="#090b0e" stroke-width="1"/>
+<circle cx="127" cy="31" r="10.64" fill="url(#cap)" stroke="#51535a" stroke-width="0.6"/>
+<path d="M127 19 L127 25.68" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<text x="127" y="52.56" text-anchor="middle" font-family="Arial, sans-serif" font-size="4.6" font-weight="600" fill="#f3f6fb">2</text>
+<g id="left-fx-button-3" >
+<circle cx="127" cy="70" r="13" fill="url(#key)" stroke="#0c0e11" stroke-width="1"/>
+<circle cx="127" cy="70" r="10.530000000000001" fill="none" stroke="#ffb365" stroke-width="1.8"/>
+<text x="127" y="71.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="700" fill="#ffb365"></text>
+</g>
+<g id="left-fx-knob-4" >
+<circle cx="172" cy="33" r="15" fill="#101115" stroke="none" stroke-width="1"/>
+<circle cx="171" cy="31" r="14" fill="url(#edge)" stroke="#090b0e" stroke-width="1"/>
+<circle cx="171" cy="31" r="10.64" fill="url(#cap)" stroke="#51535a" stroke-width="0.6"/>
+<path d="M171 19 L171 25.68" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<text x="171" y="52.56" text-anchor="middle" font-family="Arial, sans-serif" font-size="4.6" font-weight="600" fill="#f3f6fb">3</text>
+<g id="left-fx-button-4" >
+<circle cx="171" cy="70" r="13" fill="url(#key)" stroke="#0c0e11" stroke-width="1"/>
+<circle cx="171" cy="70" r="10.530000000000001" fill="none" stroke="#66edbc" stroke-width="1.8"/>
+<text x="171" y="71.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="700" fill="#66edbc"></text>
+</g>
+<g id="left-fav" >
+<rect x="225.0" y="16.5" width="20" height="15" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="235" y="25.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#f3f6fb">FAV</text>
+</g>
+<g id="left-prepare" >
+<rect x="248.0" y="16.5" width="20" height="15" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="258" y="25.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#f3f6fb">LIST</text>
+</g>
+<g id="left-browse" >
+<circle cx="247.5" cy="61" r="20" fill="#101115" stroke="none" stroke-width="1"/>
+<circle cx="246.5" cy="59" r="19" fill="url(#edge)" stroke="#090b0e" stroke-width="1"/>
+<circle cx="246.5" cy="59" r="14.44" fill="url(#cap)" stroke="#51535a" stroke-width="0.6"/>
+<path d="M246.5 42 L246.5 51.78" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<g id="left-preview" >
+<rect x="225.0" y="86.5" width="20" height="15" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="235" y="95.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#f3f6fb">PRE</text>
+</g>
+<g id="left-view" >
+<rect x="248.0" y="86.5" width="20" height="15" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="258" y="95.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#f3f6fb">VIEW</text>
+</g>
+<g id="left-flx" >
+<circle cx="49" cy="127" r="11" fill="url(#key)" stroke="#0c0e11" stroke-width="1"/>
+<circle cx="49" cy="127" r="8.91" fill="none" stroke="#66edbc" stroke-width="1.8"/>
+<text x="49" y="128.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="700" fill="#66edbc">FLX</text>
+</g>
+<g id="left-rev" >
+<circle cx="30" cy="154" r="11" fill="url(#key)" stroke="#0c0e11" stroke-width="1"/>
+<circle cx="30" cy="154" r="8.91" fill="none" stroke="#61bdff" stroke-width="1.8"/>
+<text x="30" y="155.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="700" fill="#61bdff">REV</text>
+</g>
+<g id="left-tt" >
+<circle cx="249" cy="127" r="11" fill="url(#key)" stroke="#0c0e11" stroke-width="1"/>
+<circle cx="249" cy="127" r="8.91" fill="none" stroke="#66edbc" stroke-width="1.8"/>
+<text x="249" y="128.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="700" fill="#66edbc">TT</text>
+</g>
+<g id="left-jog" >
+<circle cx="268" cy="154" r="11" fill="url(#key)" stroke="#0c0e11" stroke-width="1"/>
+<circle cx="268" cy="154" r="8.91" fill="none" stroke="#565e6c" stroke-width="1.8"/>
+<text x="268" y="155.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="700" fill="#9ba4b1">JOG</text>
+</g>
+<g id="left-jogwheel" >
+<circle cx="149" cy="218" r="114" fill="#101114" stroke="#555961" stroke-width="1"/>
+<circle cx="149" cy="218" r="111" fill="url(#edge)" stroke="#101114" stroke-width="1"/>
+<circle cx="149" cy="218" r="106" fill="none" stroke="#62656b" stroke-width="6" stroke-dasharray="0.85 1.65"/>
+<circle cx="149" cy="218" r="101" fill="#1c1e22" stroke="#080a0d" stroke-width="1"/>
+<circle cx="149" cy="218" r="94" fill="url(#platter)" stroke="#73767d" stroke-width="0.7"/>
+<path d="M149 140 L149 173" stroke="#c9cbcf" stroke-width="1.1" stroke-linecap="round"/>
+</g>
+<g id="left-shift" >
+<rect x="22.0" y="327.5" width="36" height="15" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="40" y="336.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#f3f6fb">SHIFT</text>
+</g>
+<g id="left-sync" >
+<rect x="236.5" y="327.5" width="19" height="15" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="246" y="336.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#f3f6fb">SNC</text>
+</g>
+<g id="left-master" >
+<rect x="259.5" y="327.5" width="19" height="15" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="269" y="336.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#f3f6fb">MST</text>
+</g>
+<g id="left-cue" >
+<circle cx="40" cy="388" r="21" fill="url(#key)" stroke="#0c0e11" stroke-width="1"/>
+<circle cx="40" cy="388" r="17.01" fill="none" stroke="#61bdff" stroke-width="0.7"/>
+<text x="40" y="390.38" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" font-weight="700" fill="#61bdff">CUE</text>
+</g>
+<g id="left-play" >
+<circle cx="40" cy="439" r="21" fill="url(#key)" stroke="#0c0e11" stroke-width="1"/>
+<circle cx="40" cy="439" r="17.01" fill="none" stroke="#66edbc" stroke-width="0.7"/>
+<text x="40" y="441.38" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" font-weight="700" fill="#66edbc">PLAY</text>
+</g>
+<g id="left-loop" >
+<circle cx="95" cy="359" r="15" fill="#101115" stroke="none" stroke-width="1"/>
+<circle cx="94" cy="357" r="14" fill="url(#edge)" stroke="#090b0e" stroke-width="1"/>
+<circle cx="94" cy="357" r="10.64" fill="url(#cap)" stroke="#51535a" stroke-width="0.6"/>
+<path d="M94 345 L94 351.68" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<g id="left-move" >
+<circle cx="206" cy="359" r="15" fill="#101115" stroke="none" stroke-width="1"/>
+<circle cx="205" cy="357" r="14" fill="url(#edge)" stroke="#090b0e" stroke-width="1"/>
+<circle cx="205" cy="357" r="10.64" fill="url(#cap)" stroke="#51535a" stroke-width="0.6"/>
+<path d="M205 345 L205 351.68" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<text x="117" y="358.36" text-anchor="middle" font-family="Arial, sans-serif" font-size="4" font-weight="600" fill="#f3f6fb">LOOP</text>
+<text x="181" y="358.36" text-anchor="middle" font-family="Arial, sans-serif" font-size="4" font-weight="600" fill="#f3f6fb">MOVE</text>
+<g id="left-keylock" >
+<rect x="132.5" y="349.5" width="33" height="15" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="149" y="358.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#f3f6fb">KEY</text>
+</g>
+<g id="left-mode-1" >
+<rect x="76.5" y="382.5" width="33" height="15" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="93" y="391.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#f3f6fb">HOTCUE</text>
+</g>
+<g id="left-pad-1" >
+<rect x="76.5" y="407" width="33" height="24" rx="2" fill="#282a30" stroke="#101217" stroke-width="1"/>
+<rect x="83" y="413" width="20" height="12" rx="2" fill="#34373d" stroke="#ffb365" stroke-width="0.8"/>
+</g>
+<g id="left-pad-5" >
+<rect x="76.5" y="435" width="33" height="24" rx="2" fill="#282a30" stroke="#101217" stroke-width="1"/>
+<rect x="83" y="441" width="20" height="12" rx="2" fill="#34373d" stroke="#ffb365" stroke-width="0.8"/>
+</g>
+<g id="left-mode-2" >
+<rect x="113.5" y="382.5" width="33" height="15" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="130" y="391.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#f3f6fb">STEM</text>
+</g>
+<g id="left-pad-2" >
+<rect x="113.5" y="407" width="33" height="24" rx="2" fill="#282a30" stroke="#101217" stroke-width="1"/>
+<rect x="120" y="413" width="20" height="12" rx="2" fill="#34373d" stroke="#ffb365" stroke-width="0.8"/>
+</g>
+<g id="left-pad-6" >
+<rect x="113.5" y="435" width="33" height="24" rx="2" fill="#282a30" stroke="#101217" stroke-width="1"/>
+<rect x="120" y="441" width="20" height="12" rx="2" fill="#34373d" stroke="#ffb365" stroke-width="0.8"/>
+</g>
+<g id="left-mode-3" >
+<rect x="150.5" y="382.5" width="33" height="15" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="167" y="391.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#f3f6fb">PATTERN</text>
+</g>
+<g id="left-pad-3" >
+<rect x="150.5" y="407" width="33" height="24" rx="2" fill="#282a30" stroke="#101217" stroke-width="1"/>
+<rect x="157" y="413" width="20" height="12" rx="2" fill="#34373d" stroke="#ffb365" stroke-width="0.8"/>
+</g>
+<g id="left-pad-7" >
+<rect x="150.5" y="435" width="33" height="24" rx="2" fill="#282a30" stroke="#101217" stroke-width="1"/>
+<rect x="157" y="441" width="20" height="12" rx="2" fill="#34373d" stroke="#ffb365" stroke-width="0.8"/>
+</g>
+<g id="left-mode-4" >
+<rect x="187.5" y="382.5" width="33" height="15" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="204" y="391.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#f3f6fb">FLX LOOP</text>
+</g>
+<g id="left-pad-4" >
+<rect x="187.5" y="407" width="33" height="24" rx="2" fill="#282a30" stroke="#101217" stroke-width="1"/>
+<rect x="194" y="413" width="20" height="12" rx="2" fill="#34373d" stroke="#ffb365" stroke-width="0.8"/>
+</g>
+<g id="left-pad-8" >
+<rect x="187.5" y="435" width="33" height="24" rx="2" fill="#282a30" stroke="#101217" stroke-width="1"/>
+<rect x="194" y="441" width="20" height="12" rx="2" fill="#34373d" stroke="#ffb365" stroke-width="0.8"/>
+</g>
+<g id="left-tempo" >
+<rect x="256" y="362" width="4" height="96" rx="2" fill="#090a0d" stroke="none" stroke-width="1"/>
+<path d="M248 362.0 L252 362.0" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M248 371.6 L252 371.6" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M248 381.2 L252 381.2" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M248 390.8 L252 390.8" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M248 400.4 L252 400.4" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M248 410.0 L252 410.0" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M248 419.6 L252 419.6" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M248 429.2 L252 429.2" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M248 438.8 L252 438.8" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M248 448.4 L252 448.4" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M248 458.0 L252 458.0" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<rect x="244" y="404.0" width="28" height="12" rx="2" fill="url(#edge)" stroke="#111318" stroke-width="1"/>
+<path d="M247 410.0 L269 410.0" stroke="#f3f6fb" stroke-width="1.6" stroke-linecap="round"/>
+</g>
+<g id="left-side-leds" >
+<g id="left-led-1" >
+<rect x="22" y="470" width="40" height="3" rx="1.5" fill="#61bdff" stroke="none" stroke-width="1"/>
+</g>
+<g id="left-led-2" >
+<rect x="65" y="470" width="40" height="3" rx="1.5" fill="#61bdff" stroke="none" stroke-width="1"/>
+</g>
+<g id="left-led-3" >
+<rect x="108" y="470" width="40" height="3" rx="1.5" fill="#61bdff" stroke="none" stroke-width="1"/>
+</g>
+<g id="left-led-4" >
+<rect x="151" y="470" width="40" height="3" rx="1.5" fill="#171a20" stroke="none" stroke-width="1"/>
+</g>
+<g id="left-led-5" >
+<rect x="194" y="470" width="40" height="3" rx="1.5" fill="#171a20" stroke="none" stroke-width="1"/>
+</g>
+<g id="left-led-6" >
+<rect x="237" y="470" width="40" height="3" rx="1.5" fill="#171a20" stroke="none" stroke-width="1"/>
+</g>
+</g>
+<circle cx="16" cy="143" r="8" fill="#f3f6fb" stroke="#101622" stroke-width="1.4"/>
+<text x="16" y="146.18" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.36" font-weight="700" fill="#101622">1</text>
+<circle cx="35" cy="116" r="8" fill="#f3f6fb" stroke="#101622" stroke-width="1.4"/>
+<text x="35" y="119.18" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.36" font-weight="700" fill="#101622">2</text>
+<circle cx="17" cy="31" r="8" fill="#f3f6fb" stroke="#101622" stroke-width="1.4"/>
+<text x="17" y="34.18" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.36" font-weight="700" fill="#101622">3</text>
+<circle cx="17" cy="70" r="8" fill="#f3f6fb" stroke="#101622" stroke-width="1.4"/>
+<text x="17" y="73.18" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.36" font-weight="700" fill="#101622">4</text>
+<circle cx="264" cy="117" r="8" fill="#f3f6fb" stroke="#101622" stroke-width="1.4"/>
+<text x="264" y="120.18" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.36" font-weight="700" fill="#101622">5</text>
+<circle cx="284" cy="144" r="8" fill="#f3f6fb" stroke="#101622" stroke-width="1.4"/>
+<text x="284" y="147.18" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.36" font-weight="700" fill="#101622">6</text>
+<circle cx="12" cy="470" r="8" fill="#f3f6fb" stroke="#101622" stroke-width="1.4"/>
+<text x="12" y="473.18" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.36" font-weight="700" fill="#101622">7</text>
+</g>
+<g id="right" transform="translate(452 0)">
+<rect x="19" y="12" width="171" height="76" rx="5" fill="#212329" stroke="#494c53" stroke-width="0.65"/>
+<g id="right-fx-knob-1" >
+<circle cx="40" cy="33" r="15" fill="#101115" stroke="none" stroke-width="1"/>
+<circle cx="39" cy="31" r="14" fill="url(#edge)" stroke="#090b0e" stroke-width="1"/>
+<circle cx="39" cy="31" r="10.64" fill="url(#cap)" stroke="#51535a" stroke-width="0.6"/>
+<path d="M39 19 L39 25.68" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<text x="39" y="52.56" text-anchor="middle" font-family="Arial, sans-serif" font-size="4.6" font-weight="600" fill="#f3f6fb">D/W</text>
+<g id="right-fx-button-1" >
+<circle cx="39" cy="70" r="13" fill="url(#key)" stroke="#0c0e11" stroke-width="1"/>
+<circle cx="39" cy="70" r="10.530000000000001" fill="none" stroke="#66edbc" stroke-width="0.7"/>
+<text x="39" y="71.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="700" fill="#66edbc"></text>
+</g>
+<g id="right-fx-knob-2" >
+<circle cx="84" cy="33" r="15" fill="#101115" stroke="none" stroke-width="1"/>
+<circle cx="83" cy="31" r="14" fill="url(#edge)" stroke="#090b0e" stroke-width="1"/>
+<circle cx="83" cy="31" r="10.64" fill="url(#cap)" stroke="#51535a" stroke-width="0.6"/>
+<path d="M83 19 L83 25.68" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<text x="83" y="52.56" text-anchor="middle" font-family="Arial, sans-serif" font-size="4.6" font-weight="600" fill="#f3f6fb">1</text>
+<g id="right-fx-button-2" >
+<circle cx="83" cy="70" r="13" fill="url(#key)" stroke="#0c0e11" stroke-width="1"/>
+<circle cx="83" cy="70" r="10.530000000000001" fill="none" stroke="#9ba4b1" stroke-width="1.8"/>
+<text x="83" y="71.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="700" fill="#9ba4b1"></text>
+</g>
+<g id="right-fx-knob-3" >
+<circle cx="128" cy="33" r="15" fill="#101115" stroke="none" stroke-width="1"/>
+<circle cx="127" cy="31" r="14" fill="url(#edge)" stroke="#090b0e" stroke-width="1"/>
+<circle cx="127" cy="31" r="10.64" fill="url(#cap)" stroke="#51535a" stroke-width="0.6"/>
+<path d="M127 19 L127 25.68" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<text x="127" y="52.56" text-anchor="middle" font-family="Arial, sans-serif" font-size="4.6" font-weight="600" fill="#f3f6fb">2</text>
+<g id="right-fx-button-3" >
+<circle cx="127" cy="70" r="13" fill="url(#key)" stroke="#0c0e11" stroke-width="1"/>
+<circle cx="127" cy="70" r="10.530000000000001" fill="none" stroke="#825b36" stroke-width="1.8"/>
+<text x="127" y="71.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="700" fill="#825b36"></text>
+</g>
+<g id="right-fx-knob-4" >
+<circle cx="172" cy="33" r="15" fill="#101115" stroke="none" stroke-width="1"/>
+<circle cx="171" cy="31" r="14" fill="url(#edge)" stroke="#090b0e" stroke-width="1"/>
+<circle cx="171" cy="31" r="10.64" fill="url(#cap)" stroke="#51535a" stroke-width="0.6"/>
+<path d="M171 19 L171 25.68" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<text x="171" y="52.56" text-anchor="middle" font-family="Arial, sans-serif" font-size="4.6" font-weight="600" fill="#f3f6fb">3</text>
+<g id="right-fx-button-4" >
+<circle cx="171" cy="70" r="13" fill="url(#key)" stroke="#0c0e11" stroke-width="1"/>
+<circle cx="171" cy="70" r="10.530000000000001" fill="none" stroke="#9ba4b1" stroke-width="1.8"/>
+<text x="171" y="71.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="700" fill="#9ba4b1"></text>
+</g>
+<g id="right-fav" >
+<rect x="225.0" y="16.5" width="20" height="15" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="235" y="25.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#f3f6fb">FAV</text>
+</g>
+<g id="right-prepare" >
+<rect x="248.0" y="16.5" width="20" height="15" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="258" y="25.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#f3f6fb">LIST</text>
+</g>
+<g id="right-browse" >
+<circle cx="247.5" cy="61" r="20" fill="#101115" stroke="none" stroke-width="1"/>
+<circle cx="246.5" cy="59" r="19" fill="url(#edge)" stroke="#090b0e" stroke-width="1"/>
+<circle cx="246.5" cy="59" r="14.44" fill="url(#cap)" stroke="#51535a" stroke-width="0.6"/>
+<path d="M246.5 42 L246.5 51.78" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<g id="right-preview" >
+<rect x="225.0" y="86.5" width="20" height="15" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="235" y="95.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#f3f6fb">PRE</text>
+</g>
+<g id="right-view" >
+<rect x="248.0" y="86.5" width="20" height="15" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="258" y="95.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#f3f6fb">VIEW</text>
+</g>
+<g id="right-flx" >
+<circle cx="49" cy="127" r="11" fill="url(#key)" stroke="#0c0e11" stroke-width="1"/>
+<circle cx="49" cy="127" r="8.91" fill="none" stroke="#61bdff" stroke-width="1.8"/>
+<text x="49" y="128.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="700" fill="#61bdff">FLX</text>
+</g>
+<g id="right-rev" >
+<circle cx="30" cy="154" r="11" fill="url(#key)" stroke="#0c0e11" stroke-width="1"/>
+<circle cx="30" cy="154" r="8.91" fill="none" stroke="#ffb365" stroke-width="1.8"/>
+<text x="30" y="155.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="700" fill="#ffb365">REV</text>
+</g>
+<g id="right-tt" >
+<circle cx="249" cy="127" r="11" fill="url(#key)" stroke="#0c0e11" stroke-width="1"/>
+<circle cx="249" cy="127" r="8.91" fill="none" stroke="#66edbc" stroke-width="1.8"/>
+<text x="249" y="128.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="700" fill="#66edbc">TT</text>
+</g>
+<g id="right-jog" >
+<circle cx="268" cy="154" r="11" fill="url(#key)" stroke="#0c0e11" stroke-width="1"/>
+<circle cx="268" cy="154" r="8.91" fill="none" stroke="#ffe064" stroke-width="1.8"/>
+<text x="268" y="155.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="700" fill="#ffe064">JOG</text>
+</g>
+<g id="right-jogwheel" >
+<circle cx="149" cy="218" r="114" fill="#101114" stroke="#555961" stroke-width="1"/>
+<circle cx="149" cy="218" r="111" fill="url(#edge)" stroke="#101114" stroke-width="1"/>
+<circle cx="149" cy="218" r="106" fill="none" stroke="#62656b" stroke-width="6" stroke-dasharray="0.85 1.65"/>
+<circle cx="149" cy="218" r="101" fill="#1c1e22" stroke="#080a0d" stroke-width="1"/>
+<circle cx="149" cy="218" r="94" fill="url(#platter)" stroke="#73767d" stroke-width="0.7"/>
+<path d="M149 140 L149 173" stroke="#c9cbcf" stroke-width="1.1" stroke-linecap="round"/>
+</g>
+<g id="right-shift" >
+<rect x="22.0" y="327.5" width="36" height="15" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="40" y="336.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#f3f6fb">SHIFT</text>
+</g>
+<g id="right-sync" >
+<rect x="236.5" y="327.5" width="19" height="15" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="246" y="336.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#f3f6fb">SNC</text>
+</g>
+<g id="right-master" >
+<rect x="259.5" y="327.5" width="19" height="15" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="269" y="336.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#f3f6fb">MST</text>
+</g>
+<g id="right-cue" >
+<circle cx="40" cy="388" r="21" fill="url(#key)" stroke="#0c0e11" stroke-width="1"/>
+<circle cx="40" cy="388" r="17.01" fill="none" stroke="#61bdff" stroke-width="0.7"/>
+<text x="40" y="390.38" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" font-weight="700" fill="#61bdff">CUE</text>
+</g>
+<g id="right-play" >
+<circle cx="40" cy="439" r="21" fill="url(#key)" stroke="#0c0e11" stroke-width="1"/>
+<circle cx="40" cy="439" r="17.01" fill="none" stroke="#66edbc" stroke-width="0.7"/>
+<text x="40" y="441.38" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" font-weight="700" fill="#66edbc">PLAY</text>
+</g>
+<g id="right-loop" >
+<circle cx="95" cy="359" r="15" fill="#101115" stroke="none" stroke-width="1"/>
+<circle cx="94" cy="357" r="14" fill="url(#edge)" stroke="#090b0e" stroke-width="1"/>
+<circle cx="94" cy="357" r="10.64" fill="url(#cap)" stroke="#51535a" stroke-width="0.6"/>
+<path d="M94 345 L94 351.68" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<g id="right-move" >
+<circle cx="206" cy="359" r="15" fill="#101115" stroke="none" stroke-width="1"/>
+<circle cx="205" cy="357" r="14" fill="url(#edge)" stroke="#090b0e" stroke-width="1"/>
+<circle cx="205" cy="357" r="10.64" fill="url(#cap)" stroke="#51535a" stroke-width="0.6"/>
+<path d="M205 345 L205 351.68" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<text x="117" y="358.36" text-anchor="middle" font-family="Arial, sans-serif" font-size="4" font-weight="600" fill="#f3f6fb">LOOP</text>
+<text x="181" y="358.36" text-anchor="middle" font-family="Arial, sans-serif" font-size="4" font-weight="600" fill="#f3f6fb">MOVE</text>
+<g id="right-keylock" >
+<rect x="132.5" y="349.5" width="33" height="15" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="149" y="358.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#f3f6fb">KEY</text>
+</g>
+<g id="right-mode-1" >
+<rect x="76.5" y="382.5" width="33" height="15" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="93" y="391.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#f3f6fb">HOTCUE</text>
+</g>
+<g id="right-pad-1" >
+<rect x="76.5" y="407" width="33" height="24" rx="2" fill="#282a30" stroke="#101217" stroke-width="1"/>
+<rect x="83" y="413" width="20" height="12" rx="2" fill="#34373d" stroke="#66edbc" stroke-width="0.8"/>
+</g>
+<g id="right-pad-5" >
+<rect x="76.5" y="435" width="33" height="24" rx="2" fill="#282a30" stroke="#101217" stroke-width="1"/>
+<rect x="83" y="441" width="20" height="12" rx="2" fill="#34373d" stroke="#66edbc" stroke-width="0.8"/>
+</g>
+<g id="right-mode-2" >
+<rect x="113.5" y="382.5" width="33" height="15" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="130" y="391.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#f3f6fb">STEM</text>
+</g>
+<g id="right-pad-2" >
+<rect x="113.5" y="407" width="33" height="24" rx="2" fill="#282a30" stroke="#101217" stroke-width="1"/>
+<rect x="120" y="413" width="20" height="12" rx="2" fill="#34373d" stroke="#66edbc" stroke-width="0.8"/>
+</g>
+<g id="right-pad-6" >
+<rect x="113.5" y="435" width="33" height="24" rx="2" fill="#282a30" stroke="#101217" stroke-width="1"/>
+<rect x="120" y="441" width="20" height="12" rx="2" fill="#34373d" stroke="#66edbc" stroke-width="0.8"/>
+</g>
+<g id="right-mode-3" >
+<rect x="150.5" y="382.5" width="33" height="15" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="167" y="391.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#f3f6fb">PATTERN</text>
+</g>
+<g id="right-pad-3" >
+<rect x="150.5" y="407" width="33" height="24" rx="2" fill="#282a30" stroke="#101217" stroke-width="1"/>
+<rect x="157" y="413" width="20" height="12" rx="2" fill="#34373d" stroke="#66edbc" stroke-width="0.8"/>
+</g>
+<g id="right-pad-7" >
+<rect x="150.5" y="435" width="33" height="24" rx="2" fill="#282a30" stroke="#101217" stroke-width="1"/>
+<rect x="157" y="441" width="20" height="12" rx="2" fill="#34373d" stroke="#66edbc" stroke-width="0.8"/>
+</g>
+<g id="right-mode-4" >
+<rect x="187.5" y="382.5" width="33" height="15" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="204" y="391.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#f3f6fb">FLX LOOP</text>
+</g>
+<g id="right-pad-4" >
+<rect x="187.5" y="407" width="33" height="24" rx="2" fill="#282a30" stroke="#101217" stroke-width="1"/>
+<rect x="194" y="413" width="20" height="12" rx="2" fill="#34373d" stroke="#66edbc" stroke-width="0.8"/>
+</g>
+<g id="right-pad-8" >
+<rect x="187.5" y="435" width="33" height="24" rx="2" fill="#282a30" stroke="#101217" stroke-width="1"/>
+<rect x="194" y="441" width="20" height="12" rx="2" fill="#34373d" stroke="#66edbc" stroke-width="0.8"/>
+</g>
+<g id="right-tempo" >
+<rect x="256" y="362" width="4" height="96" rx="2" fill="#090a0d" stroke="none" stroke-width="1"/>
+<path d="M248 362.0 L252 362.0" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M248 371.6 L252 371.6" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M248 381.2 L252 381.2" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M248 390.8 L252 390.8" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M248 400.4 L252 400.4" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M248 410.0 L252 410.0" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M248 419.6 L252 419.6" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M248 429.2 L252 429.2" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M248 438.8 L252 438.8" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M248 448.4 L252 448.4" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M248 458.0 L252 458.0" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<rect x="244" y="404.0" width="28" height="12" rx="2" fill="url(#edge)" stroke="#111318" stroke-width="1"/>
+<path d="M247 410.0 L269 410.0" stroke="#f3f6fb" stroke-width="1.6" stroke-linecap="round"/>
+</g>
+<g id="right-side-leds" >
+<g id="right-led-1" >
+<rect x="22" y="470" width="40" height="3" rx="1.5" fill="#ff626a" stroke="none" stroke-width="1"/>
+</g>
+<g id="right-led-2" >
+<rect x="65" y="470" width="40" height="3" rx="1.5" fill="#ff626a" stroke="none" stroke-width="1"/>
+</g>
+<g id="right-led-3" >
+<rect x="108" y="470" width="40" height="3" rx="1.5" fill="#ff626a" stroke="none" stroke-width="1"/>
+</g>
+<g id="right-led-4" >
+<rect x="151" y="470" width="40" height="3" rx="1.5" fill="#ff626a" stroke="none" stroke-width="1"/>
+</g>
+<g id="right-led-5" >
+<rect x="194" y="470" width="40" height="3" rx="1.5" fill="#ff626a" stroke="none" stroke-width="1"/>
+</g>
+<g id="right-led-6" >
+<rect x="237" y="470" width="40" height="3" rx="1.5" fill="#ff626a" stroke="none" stroke-width="1"/>
+</g>
+</g>
+<circle cx="16" cy="143" r="8" fill="#f3f6fb" stroke="#101622" stroke-width="1.4"/>
+<text x="16" y="146.18" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.36" font-weight="700" fill="#101622">1</text>
+<circle cx="35" cy="116" r="8" fill="#f3f6fb" stroke="#101622" stroke-width="1.4"/>
+<text x="35" y="119.18" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.36" font-weight="700" fill="#101622">2</text>
+<circle cx="17" cy="31" r="8" fill="#f3f6fb" stroke="#101622" stroke-width="1.4"/>
+<text x="17" y="34.18" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.36" font-weight="700" fill="#101622">3</text>
+<circle cx="17" cy="70" r="8" fill="#f3f6fb" stroke="#101622" stroke-width="1.4"/>
+<text x="17" y="73.18" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.36" font-weight="700" fill="#101622">4</text>
+<circle cx="264" cy="117" r="8" fill="#f3f6fb" stroke="#101622" stroke-width="1.4"/>
+<text x="264" y="120.18" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.36" font-weight="700" fill="#101622">5</text>
+<circle cx="284" cy="144" r="8" fill="#f3f6fb" stroke="#101622" stroke-width="1.4"/>
+<text x="284" y="147.18" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.36" font-weight="700" fill="#101622">6</text>
+<circle cx="12" cy="470" r="8" fill="#f3f6fb" stroke="#101622" stroke-width="1.4"/>
+<text x="12" y="473.18" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.36" font-weight="700" fill="#101622">7</text>
+</g>
+<g id="mixer" >
+<rect x="290" y="218" width="169" height="72" rx="4" fill="#212329" stroke="none" stroke-width="1"/>
+<g id="mixer-left-gain" >
+<circle cx="324" cy="34" r="15" fill="#101115" stroke="none" stroke-width="1"/>
+<circle cx="323" cy="32" r="14" fill="url(#edge)" stroke="#090b0e" stroke-width="1"/>
+<circle cx="323" cy="32" r="10.64" fill="url(#cap)" stroke="#51535a" stroke-width="0.6"/>
+<path d="M323 20 L323 26.68" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<text x="323" y="54.60" text-anchor="middle" font-family="Arial, sans-serif" font-size="4.7" font-weight="600" fill="#f3f6fb">GAIN</text>
+<g id="mixer-left-hi" >
+<circle cx="324" cy="106" r="15" fill="#101115" stroke="none" stroke-width="1"/>
+<circle cx="323" cy="104" r="14" fill="url(#edge)" stroke="#090b0e" stroke-width="1"/>
+<circle cx="323" cy="104" r="10.64" fill="url(#cap)" stroke="#51535a" stroke-width="0.6"/>
+<path d="M323 92 L323 98.68" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<text x="323" y="126.60" text-anchor="middle" font-family="Arial, sans-serif" font-size="4.7" font-weight="600" fill="#f3f6fb">HI</text>
+<g id="mixer-left-mid" >
+<circle cx="324" cy="149" r="15" fill="#101115" stroke="none" stroke-width="1"/>
+<circle cx="323" cy="147" r="14" fill="url(#edge)" stroke="#090b0e" stroke-width="1"/>
+<circle cx="323" cy="147" r="10.64" fill="url(#cap)" stroke="#51535a" stroke-width="0.6"/>
+<path d="M323 135 L323 141.68" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<text x="323" y="169.60" text-anchor="middle" font-family="Arial, sans-serif" font-size="4.7" font-weight="600" fill="#f3f6fb">MID</text>
+<g id="mixer-left-low" >
+<circle cx="324" cy="193" r="15" fill="#101115" stroke="none" stroke-width="1"/>
+<circle cx="323" cy="191" r="14" fill="url(#edge)" stroke="#090b0e" stroke-width="1"/>
+<circle cx="323" cy="191" r="10.64" fill="url(#cap)" stroke="#51535a" stroke-width="0.6"/>
+<path d="M323 179 L323 185.68" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<text x="323" y="213.60" text-anchor="middle" font-family="Arial, sans-serif" font-size="4.7" font-weight="600" fill="#f3f6fb">LOW</text>
+<g id="mixer-left-fx" >
+<circle cx="324" cy="239" r="15" fill="#101115" stroke="none" stroke-width="1"/>
+<circle cx="323" cy="237" r="14" fill="url(#edge)" stroke="#090b0e" stroke-width="1"/>
+<circle cx="323" cy="237" r="10.64" fill="url(#cap)" stroke="#51535a" stroke-width="0.6"/>
+<path d="M323 225 L323 231.68" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<g id="mixer-left-fx1" >
+<rect x="305.0" y="62.0" width="18" height="14" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="314" y="70.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#ffb365">FX 1</text>
+</g>
+<g id="mixer-left-fx2" >
+<rect x="323.0" y="62.0" width="18" height="14" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="332" y="70.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#66edbc">FX 2</text>
+</g>
+<g id="mixer-left-fx-on" >
+<circle cx="323" cy="272" r="14" fill="url(#key)" stroke="#0c0e11" stroke-width="1"/>
+<circle cx="323" cy="272" r="11.34" fill="none" stroke="#ffb365" stroke-width="0.7"/>
+<text x="323" y="274.38" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" font-weight="700" fill="#ffb365">FX</text>
+</g>
+<g id="mixer-left-cue" >
+<rect x="305.0" y="300.5" width="36" height="15" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="323" y="309.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#f3f6fb">CUE</text>
+</g>
+<text x="323" y="329.72" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="600" fill="#f3f6fb">A</text>
+<g id="mixer-left-volume" >
+<rect x="321" y="339" width="4" height="75" rx="2" fill="#090a0d" stroke="none" stroke-width="1"/>
+<path d="M313 339.0 L317 339.0" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M313 346.5 L317 346.5" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M313 354.0 L317 354.0" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M313 361.5 L317 361.5" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M313 369.0 L317 369.0" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M313 376.5 L317 376.5" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M313 384.0 L317 384.0" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M313 391.5 L317 391.5" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M313 399.0 L317 399.0" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M313 406.5 L317 406.5" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M313 414.0 L317 414.0" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<rect x="309" y="369.0" width="28" height="12" rx="2" fill="url(#edge)" stroke="#111318" stroke-width="1"/>
+<path d="M312 375.0 L334 375.0" stroke="#f3f6fb" stroke-width="1.6" stroke-linecap="round"/>
+</g>
+<g id="mixer-left-meter" >
+<circle cx="358" cy="115" r="2.1" fill="#61bdff" stroke="none" stroke-width="1"/>
+<circle cx="358" cy="109" r="2.1" fill="#61bdff" stroke="none" stroke-width="1"/>
+<circle cx="358" cy="103" r="2.1" fill="#61bdff" stroke="none" stroke-width="1"/>
+<circle cx="358" cy="97" r="2.1" fill="#61bdff" stroke="none" stroke-width="1"/>
+<circle cx="358" cy="91" r="2.1" fill="#61bdff" stroke="none" stroke-width="1"/>
+<circle cx="358" cy="85" r="2.1" fill="#61bdff" stroke="none" stroke-width="1"/>
+<circle cx="358" cy="79" r="2.1" fill="#ffb365" stroke="none" stroke-width="1"/>
+<circle cx="358" cy="73" r="2.1" fill="#ffb365" stroke="none" stroke-width="1"/>
+<circle cx="358" cy="67" r="2.1" fill="#ff746d" stroke="none" stroke-width="1"/>
+</g>
+<circle cx="342" cy="365" r="8" fill="#f3f6fb" stroke="#101622" stroke-width="1.4"/>
+<text x="342" y="368.18" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.36" font-weight="700" fill="#101622">8</text>
+<g id="mixer-right-gain" >
+<circle cx="428" cy="34" r="15" fill="#101115" stroke="none" stroke-width="1"/>
+<circle cx="427" cy="32" r="14" fill="url(#edge)" stroke="#090b0e" stroke-width="1"/>
+<circle cx="427" cy="32" r="10.64" fill="url(#cap)" stroke="#51535a" stroke-width="0.6"/>
+<path d="M427 20 L427 26.68" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<text x="427" y="54.60" text-anchor="middle" font-family="Arial, sans-serif" font-size="4.7" font-weight="600" fill="#f3f6fb">GAIN</text>
+<g id="mixer-right-hi" >
+<circle cx="428" cy="106" r="15" fill="#101115" stroke="none" stroke-width="1"/>
+<circle cx="427" cy="104" r="14" fill="url(#edge)" stroke="#090b0e" stroke-width="1"/>
+<circle cx="427" cy="104" r="10.64" fill="url(#cap)" stroke="#51535a" stroke-width="0.6"/>
+<path d="M427 92 L427 98.68" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<text x="427" y="126.60" text-anchor="middle" font-family="Arial, sans-serif" font-size="4.7" font-weight="600" fill="#f3f6fb">HI</text>
+<g id="mixer-right-mid" >
+<circle cx="428" cy="149" r="15" fill="#101115" stroke="none" stroke-width="1"/>
+<circle cx="427" cy="147" r="14" fill="url(#edge)" stroke="#090b0e" stroke-width="1"/>
+<circle cx="427" cy="147" r="10.64" fill="url(#cap)" stroke="#51535a" stroke-width="0.6"/>
+<path d="M427 135 L427 141.68" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<text x="427" y="169.60" text-anchor="middle" font-family="Arial, sans-serif" font-size="4.7" font-weight="600" fill="#f3f6fb">MID</text>
+<g id="mixer-right-low" >
+<circle cx="428" cy="193" r="15" fill="#101115" stroke="none" stroke-width="1"/>
+<circle cx="427" cy="191" r="14" fill="url(#edge)" stroke="#090b0e" stroke-width="1"/>
+<circle cx="427" cy="191" r="10.64" fill="url(#cap)" stroke="#51535a" stroke-width="0.6"/>
+<path d="M427 179 L427 185.68" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<text x="427" y="213.60" text-anchor="middle" font-family="Arial, sans-serif" font-size="4.7" font-weight="600" fill="#f3f6fb">LOW</text>
+<g id="mixer-right-fx" >
+<circle cx="428" cy="239" r="15" fill="#101115" stroke="none" stroke-width="1"/>
+<circle cx="427" cy="237" r="14" fill="url(#edge)" stroke="#090b0e" stroke-width="1"/>
+<circle cx="427" cy="237" r="10.64" fill="url(#cap)" stroke="#51535a" stroke-width="0.6"/>
+<path d="M427 225 L427 231.68" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<g id="mixer-right-fx1" >
+<rect x="409.0" y="62.0" width="18" height="14" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="418" y="70.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#ffb365">FX 1</text>
+</g>
+<g id="mixer-right-fx2" >
+<rect x="427.0" y="62.0" width="18" height="14" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="436" y="70.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#66edbc">FX 2</text>
+</g>
+<g id="mixer-right-fx-on" >
+<circle cx="427" cy="272" r="14" fill="url(#key)" stroke="#0c0e11" stroke-width="1"/>
+<circle cx="427" cy="272" r="11.34" fill="none" stroke="#ffb365" stroke-width="0.7"/>
+<text x="427" y="274.38" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" font-weight="700" fill="#ffb365">FX</text>
+</g>
+<g id="mixer-right-cue" >
+<rect x="409.0" y="300.5" width="36" height="15" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="427" y="309.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#f3f6fb">CUE</text>
+</g>
+<text x="427" y="329.72" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="600" fill="#f3f6fb">B</text>
+<g id="mixer-right-volume" >
+<rect x="425" y="339" width="4" height="75" rx="2" fill="#090a0d" stroke="none" stroke-width="1"/>
+<path d="M417 339.0 L421 339.0" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M417 346.5 L421 346.5" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M417 354.0 L421 354.0" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M417 361.5 L421 361.5" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M417 369.0 L421 369.0" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M417 376.5 L421 376.5" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M417 384.0 L421 384.0" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M417 391.5 L421 391.5" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M417 399.0 L421 399.0" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M417 406.5 L421 406.5" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<path d="M417 414.0 L421 414.0" stroke="#999da4" stroke-width="0.55" stroke-linecap="round"/>
+<rect x="413" y="369.0" width="28" height="12" rx="2" fill="url(#edge)" stroke="#111318" stroke-width="1"/>
+<path d="M416 375.0 L438 375.0" stroke="#f3f6fb" stroke-width="1.6" stroke-linecap="round"/>
+</g>
+<g id="mixer-right-meter" >
+<circle cx="392" cy="115" r="2.1" fill="#61bdff" stroke="none" stroke-width="1"/>
+<circle cx="392" cy="109" r="2.1" fill="#61bdff" stroke="none" stroke-width="1"/>
+<circle cx="392" cy="103" r="2.1" fill="#61bdff" stroke="none" stroke-width="1"/>
+<circle cx="392" cy="97" r="2.1" fill="#61bdff" stroke="none" stroke-width="1"/>
+<circle cx="392" cy="91" r="2.1" fill="#61bdff" stroke="none" stroke-width="1"/>
+<circle cx="392" cy="85" r="2.1" fill="#61bdff" stroke="none" stroke-width="1"/>
+<circle cx="392" cy="79" r="2.1" fill="#ffb365" stroke="none" stroke-width="1"/>
+<circle cx="392" cy="73" r="2.1" fill="#ffb365" stroke="none" stroke-width="1"/>
+<circle cx="392" cy="67" r="2.1" fill="#ff746d" stroke="none" stroke-width="1"/>
+</g>
+<circle cx="446" cy="365" r="8" fill="#f3f6fb" stroke="#101622" stroke-width="1.4"/>
+<text x="446" y="368.18" text-anchor="middle" font-family="Arial, sans-serif" font-size="9.36" font-weight="700" fill="#101622">8</text>
+<g id="mixer-main" >
+<circle cx="376" cy="34" r="15" fill="#101115" stroke="none" stroke-width="1"/>
+<circle cx="375" cy="32" r="14" fill="url(#edge)" stroke="#090b0e" stroke-width="1"/>
+<circle cx="375" cy="32" r="10.64" fill="url(#cap)" stroke="#51535a" stroke-width="0.6"/>
+<path d="M375 20 L375 26.68" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<text x="375" y="54.60" text-anchor="middle" font-family="Arial, sans-serif" font-size="4.7" font-weight="600" fill="#f3f6fb">MAIN</text>
+<g id="mixer-mix" >
+<circle cx="376" cy="149" r="15" fill="#101115" stroke="none" stroke-width="1"/>
+<circle cx="375" cy="147" r="14" fill="url(#edge)" stroke="#090b0e" stroke-width="1"/>
+<circle cx="375" cy="147" r="10.64" fill="url(#cap)" stroke="#51535a" stroke-width="0.6"/>
+<path d="M375 135 L375 141.68" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<text x="375" y="169.60" text-anchor="middle" font-family="Arial, sans-serif" font-size="4.7" font-weight="600" fill="#f3f6fb">MIX</text>
+<g id="mixer-vol" >
+<circle cx="376" cy="193" r="15" fill="#101115" stroke="none" stroke-width="1"/>
+<circle cx="375" cy="191" r="14" fill="url(#edge)" stroke="#090b0e" stroke-width="1"/>
+<circle cx="375" cy="191" r="10.64" fill="url(#cap)" stroke="#51535a" stroke-width="0.6"/>
+<path d="M375 179 L375 185.68" stroke="#f1f3f6" stroke-width="1.8" stroke-linecap="round"/>
+</g>
+<text x="375" y="213.60" text-anchor="middle" font-family="Arial, sans-serif" font-size="4.7" font-weight="600" fill="#f3f6fb">VOL</text>
+<g id="mixer-effect-1" >
+<rect x="357.0" y="226.0" width="16" height="16" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="365" y="235.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#ff817f">1</text>
+</g>
+<g id="mixer-effect-2" >
+<rect x="377.0" y="226.0" width="16" height="16" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="385" y="235.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#66edbc">2</text>
+</g>
+<g id="mixer-effect-3" >
+<rect x="357.0" y="247.0" width="16" height="16" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="365" y="256.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#61bdff">3</text>
+</g>
+<g id="mixer-effect-4" >
+<rect x="377.0" y="247.0" width="16" height="16" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="385" y="256.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#ffb365">4</text>
+</g>
+<g id="mixer-filter" >
+<rect x="357.0" y="267.5" width="36" height="15" rx="2" fill="url(#key)" stroke="#0e1013" stroke-width="1"/>
+<text x="375" y="276.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="600" fill="#ffb365">FILTER</text>
+</g>
+<g id="mixer-mic" >
+<circle cx="375" cy="308" r="11" fill="url(#key)" stroke="#0c0e11" stroke-width="1"/>
+<circle cx="375" cy="308" r="8.91" fill="none" stroke="#f3f6fb" stroke-width="0.7"/>
+<text x="375" y="309.70" text-anchor="middle" font-family="Arial, sans-serif" font-size="5" font-weight="700" fill="#f3f6fb">MIC</text>
+</g>
+<g id="model" transform="translate(375 377) rotate(-90)">
+<text x="0" y="2.52" text-anchor="middle" font-family="Arial, sans-serif" font-size="7.4" font-weight="600" fill="#f3f6fb">TRAKTOR MX2</text>
+</g>
+<g id="crossfader" transform="translate(375 448) rotate(90)">
+<rect x="-2" y="-34" width="4" height="68" rx="2" fill="#0c0e11" stroke="none" stroke-width="1"/>
+<rect x="-14" y="-6" width="28" height="12" rx="2" fill="url(#edge)" stroke="#121318" stroke-width="1"/>
+<path d="M-11 0 L11 0" stroke="#f3f6fb" stroke-width="1.6" stroke-linecap="round"/>
+</g>
+</g>
+</g>
+<g id="legend" >
+<text x="50" y="588.40" text-anchor="start" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#61bdff">EXAMPLE</text>
+<text x="118" y="589.08" text-anchor="start" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#c6d1de">A selected, half remaining. C looping.</text>
+<text x="430" y="589.08" text-anchor="start" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#c6d1de">D selected, playing and cued. B near the end.</text>
+<path d="M50 607 L790 607" stroke="#344256" stroke-width="1" stroke-linecap="round"/>
+<text x="50" y="631.74" text-anchor="start" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#61bdff">DECK SELECTION AND STATUS</text>
+<g id="guide-1" >
+<circle cx="60" cy="656" r="10" fill="#f3f6fb" stroke="#101622" stroke-width="1.4"/>
+<text x="60" y="659.98" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.7" font-weight="700" fill="#101622">1</text>
+<text x="80" y="660.76" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#f3f6fb">REV   /   Switch A–C or B–D</text>
+<text x="80" y="680.42" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#c6d1de">Blue selects A/B. Orange selects C/D.</text>
+</g>
+<g id="guide-2" >
+<circle cx="440" cy="656" r="10" fill="#f3f6fb" stroke="#101622" stroke-width="1.4"/>
+<text x="440" y="659.98" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.7" font-weight="700" fill="#101622">2</text>
+<text x="460" y="660.76" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#f3f6fb">FLX   /   Toggle Flux on the selected deck</text>
+<text x="460" y="680.42" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#c6d1de">SHIFT + FLX does the same. The LED tracks C/D.</text>
+</g>
+<text x="50" y="706.08" text-anchor="start" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#c6d1de">Transport, jog wheels, EQ, gain, mixer cue and meters follow REV.</text>
+<path d="M50 724 L790 724" stroke="#344256" stroke-width="1" stroke-linecap="round"/>
+<text x="50" y="748.74" text-anchor="start" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#61bdff">TOP FX BANK     /     LEFT DECK C + FX UNIT 1     •     RIGHT DECK D + FX UNIT 2</text>
+<text x="50" y="777.74" text-anchor="start" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#f3f6fb">PAIR</text>
+<g id="guide-3" >
+<circle cx="129" cy="774" r="10" fill="#f3f6fb" stroke="#101622" stroke-width="1.4"/>
+<text x="129" y="777.98" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.7" font-weight="700" fill="#101622">3</text>
+<text x="148" y="777.74" text-anchor="start" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#f3f6fb">KNOB</text>
+</g>
+<g id="guide-4" >
+<circle cx="298" cy="774" r="10" fill="#f3f6fb" stroke="#101622" stroke-width="1.4"/>
+<text x="298" y="777.98" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.7" font-weight="700" fill="#101622">4</text>
+<text x="317" y="777.74" text-anchor="start" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#f3f6fb">BUTTON AND LED</text>
+</g>
+<text x="611" y="777.74" text-anchor="start" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#f3f6fb">WITH SAME-SIDE SHIFT</text>
+<text x="50" y="806.42" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#f3f6fb">1</text>
+<text x="119" y="806.42" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#c6d1de">Dry/wet</text>
+<text x="288" y="806.42" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#c6d1de">Enable FX unit</text>
+<text x="288" y="821.74" text-anchor="start" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#c6d1de"></text>
+<text x="611" y="806.08" text-anchor="start" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#c6d1de">Same controls</text>
+<text x="50" y="844.42" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#f3f6fb">2</text>
+<text x="119" y="844.42" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#c6d1de">C/D low EQ</text>
+<text x="288" y="844.42" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#c6d1de">Toggle bass kill</text>
+<text x="288" y="859.74" text-anchor="start" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#c6d1de">Red killed · dim white normal</text>
+<text x="611" y="844.08" text-anchor="start" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#c6d1de">FX parameter and button 1</text>
+<text x="50" y="882.42" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#f3f6fb">3</text>
+<text x="119" y="882.42" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#c6d1de">C/D Mixer FX amount</text>
+<text x="288" y="882.42" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#c6d1de">Toggle Mixer FX</text>
+<text x="288" y="897.74" text-anchor="start" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#c6d1de">Selected FX color · dim when off</text>
+<text x="611" y="882.08" text-anchor="start" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#c6d1de">FX parameter and button 2</text>
+<text x="50" y="920.42" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#f3f6fb">4</text>
+<text x="119" y="920.42" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#c6d1de">C/D volume</text>
+<text x="288" y="920.42" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#c6d1de">Toggle loop</text>
+<text x="288" y="935.74" text-anchor="start" font-family="Arial, sans-serif" font-size="11" font-weight="400" fill="#c6d1de">Green active · dim white inactive</text>
+<text x="611" y="920.08" text-anchor="start" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#c6d1de">FX parameter and button 3</text>
+<text x="50" y="961.08" text-anchor="start" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#c6d1de">Double-tap button 4 to start or resize an 8-beat loop. Knobs 2–4 use soft takeover. SHIFT shows native FX button feedback.</text>
+<path d="M50 981 L790 981" stroke="#344256" stroke-width="1" stroke-linecap="round"/>
+<text x="50" y="1005.74" text-anchor="start" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#61bdff">FIXED CONTROLS     /     LEFT A + C     •     RIGHT B + D</text>
+<g id="guide-5" >
+<circle cx="60" cy="1030" r="10" fill="#f3f6fb" stroke="#101622" stroke-width="1.4"/>
+<text x="60" y="1033.98" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.7" font-weight="700" fill="#101622">5</text>
+<text x="80" y="1034.76" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#f3f6fb">TT   /   Play or pause C/D</text>
+<text x="80" y="1054.42" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#c6d1de">Green while playing. Off when paused.</text>
+</g>
+<g id="guide-6" >
+<circle cx="440" cy="1030" r="10" fill="#f3f6fb" stroke="#101622" stroke-width="1.4"/>
+<text x="440" y="1033.98" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.7" font-weight="700" fill="#101622">6</text>
+<text x="460" y="1034.76" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#f3f6fb">JOG   /   Headphone cue for C/D</text>
+<text x="460" y="1054.42" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#c6d1de">Yellow when cue is on. Off when cue is off.</text>
+</g>
+<g id="guide-7" >
+<circle cx="60" cy="1082" r="10" fill="#f3f6fb" stroke="#101622" stroke-width="1.4"/>
+<text x="60" y="1085.98" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.7" font-weight="700" fill="#101622">7</text>
+<text x="80" y="1086.76" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#f3f6fb">Side LEDs   /   A/B time remaining</text>
+<text x="80" y="1106.42" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#c6d1de">Six blue segments count down to one.</text>
+</g>
+<g id="guide-8" >
+<circle cx="440" cy="1082" r="10" fill="#f3f6fb" stroke="#101622" stroke-width="1.4"/>
+<text x="440" y="1085.98" text-anchor="middle" font-family="Arial, sans-serif" font-size="11.7" font-weight="700" fill="#101622">8</text>
+<text x="460" y="1086.76" text-anchor="start" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#f3f6fb">Channel faders and Mixer FX   /   A/B</text>
+<text x="460" y="1106.42" text-anchor="start" font-family="Arial, sans-serif" font-size="13" font-weight="400" fill="#c6d1de">Mixer FX knobs and buttons stay on A/B.</text>
+</g>
+<text x="50" y="1129.08" text-anchor="start" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#c6d1de">The A/B channel faders also use soft takeover.</text>
+<text x="50" y="1148.08" text-anchor="start" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#c6d1de">SHIFT + TT selects Turntable mode. SHIFT + JOG selects Jog mode. Both act on the selected deck.</text>
+<path d="M50 1154 L790 1154" stroke="#344256" stroke-width="1" stroke-linecap="round"/>
+<text x="50" y="1178.74" text-anchor="start" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#61bdff">PLAYBACK COLORS     /     SIDE LEDS FOR A/B     •     FLX FOR C/D</text>
+<circle cx="55" cy="1202" r="5" fill="#61bdff" stroke="#61bdff" stroke-width="0.7"/>
+<text x="68" y="1206.08" text-anchor="start" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#c6d1de">Playing</text>
+<circle cx="205" cy="1202" r="5" fill="#66edbc" stroke="#66edbc" stroke-width="0.7"/>
+<text x="218" y="1206.08" text-anchor="start" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#c6d1de">Looping</text>
+<circle cx="360" cy="1202" r="5" fill="#ff626a" stroke="#ff626a" stroke-width="0.7"/>
+<text x="373" y="1206.08" text-anchor="start" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#c6d1de">Flashing red · track ending</text>
+<circle cx="615" cy="1202" r="5" fill="#565e6c" stroke="#8997a9" stroke-width="0.7"/>
+<text x="628" y="1206.08" text-anchor="start" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#c6d1de">Paused or stopped</text>
+<text x="50" y="1234.08" text-anchor="start" font-family="Arial, sans-serif" font-size="12" font-weight="400" fill="#c6d1de">Loops take priority over end warnings. The entire side strip turns green or flashes red for these states.</text>
+</g>
+</svg>
